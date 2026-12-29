@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[64118,["/_next/static/chunks/0kpm2fkdpr-o3.js","/_next/static/chunks/0q2bx7uh~e9iz.js"],""]
+3:I[51063,["/_next/static/chunks/0kpm2fkdpr-o3.js","/_next/static/chunks/0q2bx7uh~e9iz.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"not-found","children":[["$","p",null,{"className":"eyebrow","children":"Página não encontrada"}],["$","h1",null,{"children":"Este caminho não está no nosso cardápio."}],["$","p",null,{"children":"Volte para a página inicial e continue descobrindo a Asmar's."}],["$","$L2",null,{"className":"button button-primary","href":"/","children":"Voltar ao início"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"C2lylL-aNFk1nGNclSXAA"}
+5:null

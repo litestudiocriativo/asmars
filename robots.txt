@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://asmar-campo-grande.vercel.app
+Sitemap: https://asmar-campo-grande.vercel.app/sitemap.xml

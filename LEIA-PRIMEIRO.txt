@@ -1,0 +1,9 @@
+SITE ASMAR'S — ARQUIVOS PARA HOSPEDAGEM
+
+1. Apague todos os arquivos antigos da pasta public_html da hospedagem.
+2. Extraia TODOS os arquivos deste ZIP dentro da pasta public_html.
+3. Não envie apenas o index.html: as pastas assets e images também são obrigatórias.
+4. Depois de extrair, confira se existe public_html/index.html e public_html/assets.
+5. Acesse o domínio normalmente.
+
+Se o painel criar uma pasta extra ao descompactar, mova o CONTEÚDO dela para public_html.
