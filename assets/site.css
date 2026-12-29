@@ -2412,3 +2412,7 @@ p {
 .faq-list summary {
   padding: 16px 0;
 }
+
+[hidden] {
+  display: none !important;
+}

@@ -36,6 +36,7 @@
     <link rel="preload" href="/assets/fonts/gelasio-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/images/hero-asmar.webp" as="image" />
     <link rel="stylesheet" href="/assets/site.css" />
+    <script src="/assets/cardapio.js" defer></script>
   </head>
   <body>
     <script type="application/ld+json">
@@ -215,7 +216,7 @@
             ></a>
           </div>
           <div class="featured-grid">
-            <article class="featured-card">
+            <article class="featured-card" data-product="cafe-turco-istambul">
               <div class="featured-image">
                 <img
                   src="/images/cafe-turco-ibrik.webp"
@@ -228,10 +229,10 @@
               <div class="featured-copy">
                 <h3>Café turco no ibrik</h3>
                 <p>Preparado na hora · serve 2 pessoas</p>
-                <strong>R$ 28,00</strong>
+                <strong><span data-price>R$ 28,00</span></strong>
               </div>
             </article>
-            <article class="featured-card">
+            <article class="featured-card" data-product="cafe-turco-em-sache-250g">
               <div class="featured-image">
                 <img
                   src="/images/cafe-istambul.webp"
@@ -242,12 +243,12 @@
                 />
               </div>
               <div class="featured-copy">
-                <h3>Café turco em sachê 250g</h3>
+                <h3 data-name>Café turco em sachê 250g</h3>
                 <p>Para preparar em casa</p>
-                <strong>R$ 86,90</strong>
+                <strong><span data-price>R$ 86,90</span></strong>
               </div>
             </article>
-            <article class="featured-card">
+            <article class="featured-card" data-product="baklava-caju-com-pistache">
               <div class="featured-image">
                 <img
                   src="/images/baklava-caju-pistache.webp"
@@ -258,12 +259,12 @@
                 />
               </div>
               <div class="featured-copy">
-                <h3>Baklava Caju com Pistache</h3>
+                <h3 data-name>Baklava Caju com Pistache</h3>
                 <p>Folhado, castanha de caju e pistache</p>
-                <strong>R$ 28,00 / 100g</strong>
+                <strong><span data-price>R$ 28,00</span><span data-unit> / 100g</span></strong>
               </div>
             </article>
-            <article class="featured-card">
+            <article class="featured-card" data-product="ninho-pistache">
               <div class="featured-image">
                 <img
                   src="/images/ninho-pistache-destaque.webp"
@@ -274,9 +275,9 @@
                 />
               </div>
               <div class="featured-copy">
-                <h3>Ninho Pistache</h3>
+                <h3 data-name>Ninho Pistache</h3>
                 <p>Massa delicada com pistache</p>
-                <strong>R$ 28,00 / 100g</strong>
+                <strong><span data-price>R$ 28,00</span><span data-unit> / 100g</span></strong>
               </div>
             </article>
           </div>
