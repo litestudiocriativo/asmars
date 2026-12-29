@@ -2,3 +2,5 @@ DirectoryIndex index.html
 Options -Indexes
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .css .js .json .xml
+
+ErrorDocument 404 /404.html
